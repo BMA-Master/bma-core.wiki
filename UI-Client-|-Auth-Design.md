@@ -8,4 +8,4 @@ We've defined a server-side logout feature in case we want to close the SSE conn
 
 The password credentials are never transmitted over the network and are stored as hash values at rest.
 
-<img width="1279" height="1536" alt="m5t_saas_auth_flow" src="https://github.com/user-attachments/assets/d885bd4f-d2f1-4e47-8aa1-7d2fc3359665" />
+<img width="1279" height="1618" alt="m5t_saas_auth_flow" src="https://github.com/user-attachments/assets/222665fa-95fa-4e25-bd24-741f2a995e15" />
